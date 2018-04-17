@@ -1,4 +1,4 @@
-As you know, on May 31, 2018 MailChimp will be retiring support for TLS versions 1.0 and 1.1
+As you know, on May 31, 2018 [MailChimp will be retiring support for TLS versions 1.0 and 1.1](https://devs.mailchimp.com/blog/tls-1-0-and-1-1-deprecation/)
 
 Try this tinny code to make sure that your server has the correct openssl lib
 ```
