@@ -12,7 +12,7 @@ Try this tinny code to make sure that your server has the correct openssl lib
  echo "Your TLS version is: " . ( $tlsVer['tls_version'] ? $tlsVer['tls_version'] : 'no TLS support' ) . "\n";
 ```
 
-If the result is not **Your TSL version is: TLS 1.2**
+If the result is not **Your TLS version is: TLS 1.2**
 You must update your openssl lib
 
 If you are using RedHat Enterprise Linux, or CentOS
