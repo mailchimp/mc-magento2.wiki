@@ -17,11 +17,11 @@ You must update your openssl lib
 
 If you are using RedHat Enterprise Linux, or CentOS
 
- - version 6, you will need to take package updates. You can do this by running **sudo yum update openssl libcurl**, and restarting your web server.
+ - version 6 and higher, you will need to take package updates. You can do this by running **sudo yum update openssl libcurl**, and restarting your web server.
  - version 5, you will need to upgrade to at least Red Hat Enterprise Linux 6. We recommend rebuilding your server, as the upgrade process is risky.
 
 If you are using Ubuntu
 
- - 12.04 LTS (Precise), you will need to take package updates. You can do this by running **sudo apt-get update && sudo apt-get install --only-upgrade openssl**, and then restarting your web server. You may also need to update your libssl. You can update this by running **sudo apt-get update && sudo apt-get install --only-upgrade libssl-dev**.
+ - 12.04 LTS (Precise) and higher, you will need to take package updates. You can do this by running **sudo apt-get update && sudo apt-get install --only-upgrade openssl**, and then restarting your web server. You may also need to update your libssl. You can update this by running **sudo apt-get update && sudo apt-get install --only-upgrade libssl-dev**.
  - 10.10 (Maverick), 11.04 (Natty), or 11.10 (Oneiric), you will need to upgrade to at least Ubuntu 12.04 (Precise). The easiest way to do this is to rebuild your server, as upgrading from these non-LTS Ubuntu versions is not supported.
  - 10.04 LTS (Lucid), you will need to upgrade to at least Ubuntu 12.04 (Precise). We recommend rebuilding your server, as the upgrade process is risky.
