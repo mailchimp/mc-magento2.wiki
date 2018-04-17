@@ -9,7 +9,7 @@ Try this tinny code to make sure that your server has the correct openssl lib
  $response = curl_exec($ch);
  curl_close($ch);
  $tlsVer = json_decode($response, true);
- echo "Your TSL version is: " . ( $tlsVer['tls_version'] ? $tlsVer['tls_version'] : 'no TLS support' ) . "\n";
+ echo "Your TLS version is: " . ( $tlsVer['tls_version'] ? $tlsVer['tls_version'] : 'no TLS support' ) . "\n";
 ```
 
 If the result is not **Your TSL version is: TLS 1.2**
