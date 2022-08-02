@@ -66,7 +66,9 @@ and Magento 2.4 uses 103.4.x
 2\. Execute the aforementioned command in your terminal inside your
 Magento's root directory. If you like you can write it like this
 
-which composer to check the Composer version you have is compatible.
+**php[version] 'which composer' require mailchimp/mc-magento2:103.4.46**
+
+ to check the Composer version you have is compatible.
 
 3\. Afterwards, execute the following commands:
 
