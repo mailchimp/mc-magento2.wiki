@@ -66,9 +66,9 @@ and Magento 2.4 uses 103.4.x
 2\. Execute the aforementioned command in your terminal inside your
 Magento's root directory. If you have many versions of PHP installed for different purposes can write it like this:
 
-**php[version] 'which composer' require mailchimp/mc-magento2:103.4.46**
+**php[version] `which composer` require mailchimp/mc-magento2:103.4.46**
 
-**'which composer'** helps the command to check the full path of Composer when it is globally installed.
+**`which composer`** helps the command to check the full path of Composer when it is globally installed.
 
 3\. Afterwards, execute the following commands:
 
