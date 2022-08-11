@@ -48,9 +48,9 @@ it.
 ![image](https://user-images.githubusercontent.com/6222792/178552464-80e444b6-f697-427a-8c17-16500d7034cd.png)
 
 It looks like this:
-
-**composer require mailchimp/mc-magento2:103.4.45**
-
+```
+composer require mailchimp/mc-magento2:103.4.45
+```
 There is a version of the module for each 2.x version of Magento 2.
 
 Magento 2.1 uses 100.1.x,
@@ -65,19 +65,19 @@ and Magento 2.4 uses 103.4.x
 
 2\. Execute the aforementioned command in your terminal inside your
 Magento's root directory. If you have many versions of PHP installed for different purposes can write it like this:
-
-**php[version] `which composer` require mailchimp/mc-magento2:103.4.46**
-
-**`which composer`** helps the command to check the full path of Composer when it is globally installed.
+```
+php[version] `which composer` require mailchimp/mc-magento2:103.4.46
+```
+``` `which composer` ``` helps the command to check the full path of Composer when it is globally installed.
 
 3\. Afterwards, execute the following commands:
+```
+php bin/magento setup:upgrade
 
-**php bin/magento setup:upgrade**
+php bin/magento setup:di:compile
 
-**php bin/magento setup:di:compile**
-
-**php bin/magento cache:flush**
-
+php bin/magento cache:flush
+```
 4\. Enter your magento admin page. On the dashboard side bar, you should
 see a linked titled "Mailchimp" featuring Freddie as the logo.
 
@@ -171,17 +171,17 @@ To set the cron, you can set it automatically or manually.
 
 To set it automatically insert the following command in your terminal
 inside your Magento's root directory:
-
+```
 php bin/magento cron:install ---force
-
+```
 This command does not exist in version 2.1x, so in case that's the
 version you are using you must set it manually.
 
 To do that, execute the following command inside your Magento's root
 directory:
-
-**sudo crontab -u filesystemowner -e**
-
+```
+sudo crontab -u filesystemowner -e
+```
 To explain, -u is to set the user to whoever is owner of the file
 system.
 
@@ -192,26 +192,22 @@ This will show you the file where you can set the cron jobs to be
 incorporated by the server.
 
 The format of the cron must look like this template.
+```
+# MAGENTO START
 
-\#\~ MAGENTO START
+* * * * * /usr/bin/php /the/path/to/magento/bin/magento cron:run | grep -v Ran jobs by schedule >> /the/path/to/magento/magento2/var/log/magento.cron.log
 
-\* \* \* \* \* /usr/bin/php /the/path/to/magento/bin/magento cron:run \|
-grep -v Ran jobs by schedule \>\>
-/the/path/to/magento/magento2/var/log/magento.cron.log
+* * * * * /usr/bin/php /the/path/to/magento/update/cron.php >> /the/path/to/magento/var/log/update.cron.log
 
-\* \* \* \* \* /usr/bin/php /the/path/to/magento/update/cron.php \>\>
-/the/path/to/magento/var/log/update.cron.log
+* * * * * /usr/bin/php /the/path/to/magento/bin/magento setup:cron:run >> /var/www/html/magento2/var/log/setup.cron.log
 
-\* \* \* \* \* /usr/bin/php /the/path/to/magento/bin/magento
-setup:cron:run \>\> /var/www/html/magento2/var/log/setup.cron.log
-
-\#\~ MAGENTO END
-
+# MAGENTO END
+```
 Let's explain what is going on here:
 
-The \* \* \* \* \* is the timeframe in which the main cron job will be
+The * * * * * is the timeframe in which the main cron job will be
 executed every since to check if any module (such as Mailchimp) has a
-cron job to run. Each \* represents a different time unit, standing from
+cron job to run. Each * represents a different time unit, standing from
 left to right minutes, hours, days of the month, months, and days of the
 week (Monday, Tuesday, etc). The \* also stands for "every and each of
 this time unit", so that what \* \* \* \* \* basically means is "I want
@@ -223,9 +219,9 @@ severe errors.
 usr/php/bin is the path of the PHP installation your Magento is using to
 run. In order to accurately determine which it is, execute the following
 command inside your Magento's root directory:
-
-**php \--info \| grep ini**
-
+```
+php --info | grep ini
+```
 /the/path/to/magento is the location of your Magento's root directory
 including it.
 
