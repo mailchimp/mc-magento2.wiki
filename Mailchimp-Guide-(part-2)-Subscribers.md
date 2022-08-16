@@ -183,5 +183,14 @@ address.
 
 Obviously the extension maps a magento address to a mailchimp address.
 
+When you changes the mailchimp store on this configuration, the data in the tables 
+remains there (this is because if you wish to return to the old mailchimp store you 
+don't need to re-sync), but if you don't think to return to this old store the better option
+is delete this old data.
+
+![image](https://user-images.githubusercontent.com/6222792/184787762-a4bc074d-c978-46e1-a802-28ec899b5040.png)
+
+The button only appears if unused register need to be deleted
+
 For now, this is all about subscribers, in the next one we will see how
 to synchronise your ecommerce data.
