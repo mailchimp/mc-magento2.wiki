@@ -40,7 +40,8 @@ regular subscribers.
 Installing Mailchimp for Magento 2
 ==================================
 
-1\. Go to the extensions repo where the releases are listed. You must
+### 1. Select the right version
+Go to the extensions repo where the releases are listed. You must
 search according to your version of Magento to determine which version
 of the module you can use, There you will find the command to install
 it.
@@ -63,14 +64,16 @@ Magento 2.3.6-p1 onwards uses 102.3.x-p1,
 
 and Magento 2.4 uses 103.4.x
 
-2\. Execute the aforementioned command in your terminal inside your
+### 2. Install via composer
+Execute the aforementioned command in your terminal inside your
 Magento's root directory. If you have many versions of PHP installed for different purposes can write it like this:
 ```
 php[version] `which composer` require mailchimp/mc-magento2:103.4.46
 ```
 ``` `which composer` ``` helps the command to check the full path of Composer when it is globally installed.
 
-3\. Afterwards, execute the following commands:
+### 3. Update your magento installation
+Afterwards, execute the following commands:
 ```
 php bin/magento setup:upgrade
 
@@ -78,21 +81,25 @@ php bin/magento setup:di:compile
 
 php bin/magento cache:flush
 ```
-4\. Enter your magento admin page. On the dashboard side bar, you should
+### 4. Check the installation
+Enter your magento admin page. On the dashboard side bar, you should
 see a linked titled "Mailchimp" featuring Freddie as the logo.
 
 ![image](https://user-images.githubusercontent.com/6222792/178552720-e8972137-912a-448d-b5d3-602f30ff8729.png)
 
-5\. Open the Menu, and click on Configuration.
+### 5. 
+Open the Menu, and click on Configuration.
 
 ![image](https://user-images.githubusercontent.com/6222792/178553326-8f5637ed-ecd0-4873-94b0-19b21cb7c2db.png)
 
-6\. There you will find a substrings node titled Mailchimp General
+### 6. 
+There you will find a substrings node titled Mailchimp General
 Configuration, which by default is disabled. Set it to Yes.
 
 ![image](https://user-images.githubusercontent.com/6222792/178552851-3582713c-dddb-4331-83c3-343bc7275e1e.png)
 
-7\. Click on the button that says Get API Credentials. This will open a
+## 7. Configure your API key
+Click on the button that says Get API Credentials. This will open a
 pop up to enter your Mailchimp account credentials.
 
 ![image](https://user-images.githubusercontent.com/6222792/178552907-6af8d8d8-77f6-482e-83d4-b5d7da1b6fa5.png)
@@ -122,7 +129,8 @@ shows him as subscribed through the store's, while the second shows him
 as subscribed through the module. You will be able to tell which
 subscribers in the Audience were linked to the module.
 
-8\. Once you've done this, the stores you've already created through this
+## 8. configure the extension
+Once you've done this, the stores you've already created through this
 account will be displayed in the dropdown menu of Mailchimp Store. If
 you like, you can select one you already have. This will automatically
 select the Mailchimp List, since a store is linked to an List/Audience
@@ -157,7 +165,8 @@ find out how to do so:
 HEADS UP: if you've already configured your cron in Magento to be up and
 running, you can skip the last step of this tutorial.
 
-9\. The last step to ensure the correct functioning of the module is
+## 9.Configure your crontab
+ The last step to ensure the correct functioning of the module is
 setting up the cron correctly.
 
 What is a cron? Basically, it is a task automation that you set in your
