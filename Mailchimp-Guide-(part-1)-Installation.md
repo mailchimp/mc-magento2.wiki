@@ -98,7 +98,7 @@ Configuration, which by default is disabled. Set it to Yes.
 
 ![image](https://user-images.githubusercontent.com/6222792/178552851-3582713c-dddb-4331-83c3-343bc7275e1e.png)
 
-## 7. Configure your API key
+### 7. Configure your API key
 Click on the button that says Get API Credentials. This will open a
 pop up to enter your Mailchimp account credentials.
 
