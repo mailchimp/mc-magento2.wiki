@@ -129,7 +129,7 @@ shows him as subscribed through the store's, while the second shows him
 as subscribed through the module. You will be able to tell which
 subscribers in the Audience were linked to the module.
 
-## 8. configure the extension
+### 8. Configure the extension
 Once you've done this, the stores you've already created through this
 account will be displayed in the dropdown menu of Mailchimp Store. If
 you like, you can select one you already have. This will automatically
@@ -165,7 +165,7 @@ find out how to do so:
 HEADS UP: if you've already configured your cron in Magento to be up and
 running, you can skip the last step of this tutorial.
 
-## 9.Configure your crontab
+### 9.Configure your crontab
  The last step to ensure the correct functioning of the module is
 setting up the cron correctly.
 
