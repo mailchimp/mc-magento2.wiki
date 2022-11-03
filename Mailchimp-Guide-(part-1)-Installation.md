@@ -87,12 +87,12 @@ see a linked titled "Mailchimp" featuring Freddie as the logo.
 
 ![image](https://user-images.githubusercontent.com/6222792/178552720-e8972137-912a-448d-b5d3-602f30ff8729.png)
 
-### 5. 
+### 5. Access the menu
 Open the Menu, and click on Configuration.
 
 ![image](https://user-images.githubusercontent.com/6222792/178553326-8f5637ed-ecd0-4873-94b0-19b21cb7c2db.png)
 
-### 6. 
+### 6. Activate the module
 There you will find a substrings node titled Mailchimp General
 Configuration, which by default is disabled. Set it to Yes.
 
