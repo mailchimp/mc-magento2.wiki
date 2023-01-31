@@ -57,25 +57,25 @@ This is a different case, to begin with, Magento does not consider Guest
 Carts as Abandoned Carts, but we do. Based on a few criteria:
 
 -   1\) If we abandon a cart as a guest, with a customer email, then it\'s
-    > not an abandoned cart. As it would not be logical to send an email to a
-    > registered customer of something that anybody with that email address in
-    > their possession could have done.
+     not an abandoned cart. As it would not be logical to send an email to a
+     registered customer of something that anybody with that email address in
+     their possession could have done.
 
 -   2\) If the email that exists in the cart is not from a registered
-    > customer, then our module checks a few more things to consider it an
-    > abandoned cart.
+     customer, then our module checks a few more things to consider it an
+     abandoned cart.
 
     -   a\) Is there an existing order for that same email, which is newer than
-        > the Quote? Then the cart is not an abandoned cart. The customer may have
-        > started adding products to the cart but did not finish the checkout
-        > process for whatever reason, then, when they tried to keep buying, the
-        > cookie expired, so they had to start over and finally placed the order
-        > in a different session. So in this case it is clearly not an abandoned
-        > cart.
+         the Quote? Then the cart is not an abandoned cart. The customer may have
+         started adding products to the cart but did not finish the checkout
+         process for whatever reason, then, when they tried to keep buying, the
+         cookie expired, so they had to start over and finally placed the order
+         in a different session. So in this case it is clearly not an abandoned
+         cart.
 
     -   b\) Is there a newer abandoned cart using that same email address? It\'s
-        > the same as before, but the customer did not finish the checkout
-        > process. So the abandoned cart that matters is the newest.
+         the same as before, but the customer did not finish the checkout
+         process. So the abandoned cart that matters is the newest.
 
 Obviously, if the cart is modified (for example, a new product is added
 to the cart), it resyncs to Mailchimp.
